@@ -1,0 +1,28 @@
+{
+  "name": "faah-test-runner",
+  "displayName": "FAAAH Test Runner",
+  "description": "Plays a screaming sound when tests fail.",
+  "version": "0.0.1",
+  "publisher": "MansojuVivekananda",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./src/extension.js",
+  "contributes": {},
+  "dependencies": {
+    "sound-play": "^1.1.0"
+  },
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
